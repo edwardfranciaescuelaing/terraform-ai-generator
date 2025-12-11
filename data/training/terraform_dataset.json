@@ -1,0 +1,10 @@
+[
+  {
+    "instruction": "Crear un bucket S3 privado para almacenar logs llamado 'logs-bucket'",
+    "output": "resource \"aws_s3_bucket\" \"logs_bucket\" {\n  bucket = \"logs-bucket\"\n  acl    = \"private\"\n}"
+  },
+  {
+    "instruction": "Crear una VPC con cidr 192.168.0.0/16",
+    "output": "resource \"aws_vpc\" \"main\" {\n  cidr_block = \"192.168.0.0/16\"\n}"
+  }
+]

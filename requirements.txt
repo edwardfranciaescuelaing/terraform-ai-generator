@@ -1,0 +1,13 @@
+transformers==4.40.1
+accelerate==0.29.0
+datasets==2.18.0
+peft==0.10.0
+bitsandbytes==0.42.0
+langchain==0.1.14
+langchain-community==0.0.29
+sentence-transformers==2.6.1
+chromadb==0.4.24
+fastapi==0.110.0
+uvicorn==0.29.0
+langserve==0.0.41
+python-dotenv==1.0.1
